@@ -1,6 +1,21 @@
-# 🎓 Student Marks Prediction ML App
+## 🚀 Live Demo
 
-This project predicts student marks based on the number of hours studied using a Machine Learning regression model.
+You can try the deployed app here:
+
+🔗 https://studentmarkspredictor-sjbjs3tirdbcu5z6etghmj.streamlit.app/
+
+## 🧠 About the Project
+
+This is an end-to-end Machine Learning project that predicts student marks based on study hours.
+
+It covers:
+- Data preprocessing
+- Model training using scikit-learn
+- Model serialization with joblib
+- Interactive web app using Streamlit
+- Data visualization (EDA + regression insights)
+- Cloud deployment
+
 
 ## 🚀 Tech Stack
 - Python
