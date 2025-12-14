@@ -1,7 +1,8 @@
-pandas 2.2.3v
-numpy 1.26.4v
-scikit_learn 1.6.1v
-streamlit 1.52.1v
-seaborn 0.13.2v
-matplotlib 3.10.3v
+pandas 
+numpy 
+scikit_learn 
+streamlit 
+seaborn 
+matplotlib 
+joblib
 
