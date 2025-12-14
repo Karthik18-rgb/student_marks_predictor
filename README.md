@@ -20,17 +20,17 @@ This project predicts student marks based on the number of hours studied using a
    pip install -r requirements.txt
 
 2. Run the app:
-   python -m streamlit run app.py
+   streamlit run app.py
 
 ## 📂 Project Structure
 
-student_marks/
+student_marks_predictor/
 │
 ├── data/
 │   └── student_scores.csv
 │
 ├── model/
-│   └── student_marks_model.pkl
+│   └── student_model.pkl
 │
 ├── train_model.py
 ├── app.py
